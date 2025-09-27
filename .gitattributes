@@ -1,0 +1,21 @@
+# Normalize text files to LF in repo, convert on checkout (with core.autocrlf=true)
+* text=auto
+
+# Force LF for source files (avoids churn across OSes)
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.csv text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.ipynb binary

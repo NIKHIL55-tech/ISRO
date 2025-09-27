@@ -1,0 +1,70 @@
+# ========================
+# 🧠 Core ML / NLP Libraries
+# ========================
+torch>=1.13.1
+transformers==4.30.2
+sentence-transformers==2.2.2
+datasets>=2.14.0
+huggingface_hub==0.14.1  # Compatible with sentence-transformers 2.2.2 (has cached_download)
+accelerate==0.18.0  # Compatible with transformers 4.30.2 and hf_hub 0.14.x
+scikit-learn
+spacy
+nltk
+textstat
+
+# ========================
+# 📊 Data Processing & Utilities
+# ========================
+pandas>=1.5.0
+numpy==1.26.4  # Pin <2.0 to avoid ChromaDB/Numpy 2.0 incompatibilities
+tqdm>=4.64.0
+matplotlib
+python-dotenv
+
+# ========================
+# 🔍 Vector Database (RAG)
+# ========================
+chromadb==0.4.24
+
+# ========================
+# 🌐 Web Scraping & Parsing
+# ========================
+beautifulsoup4
+requests
+aiohttp
+selenium
+lxml
+feedparser
+
+# ========================
+# 🌐 Knowledge Graphs
+# ========================
+networkx
+
+# ========================
+# ⚙️ Backend & Frontend
+# ========================
+fastapi
+uvicorn
+streamlit
+
+# ========================
+# 📄 Document Processing
+# ========================
+PyPDF2
+pdfplumber
+python-docx
+openpyxl
+pillow
+python-magic
+
+# ========================
+# ✅ Testing
+# ========================
+pytest
+
+# ========================
+# 📈 Optional Monitoring
+# ========================
+tensorboard>=2.12.0
+wandb>=0.15.0
